@@ -1,0 +1,2 @@
+# Historical matrix building
+The principal-row builder is retained for historical provenance only. Use reconstruct_base_window.py for the homogeneous T=126 publication fields: it validates the data grids and reconstructs the 180 affected rows from the original TRACE records. The historical frequency-specific builders used the maximum of the three principal columns without restoring the observation window.

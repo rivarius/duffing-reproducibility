@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+11_reproducibility/quick_replay_figures/
+07_local_dynamics/representative_transient_audit_recomputed.csv

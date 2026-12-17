@@ -1,0 +1,11 @@
+Data license: Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Juan José Rivas-Ramírez and Joaquin Estevez Delgado.
+
+The numerical data, derived tables, and archived figure outputs in this
+repository may be shared and adapted for any purpose, provided appropriate
+credit is given, a link to the license is provided, and changes are indicated.
+
+License information and legal code:
+https://creativecommons.org/licenses/by/4.0/
+https://creativecommons.org/licenses/by/4.0/legalcode

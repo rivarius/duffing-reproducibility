@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "Numerical data and code for initial-condition-dependent Lyapunov maps in the forced Duffing oscillator"
+message: "If you use this data or code, please cite the repository and the associated article."
+type: software
+authors:
+  - family-names: "Rivas-Ramírez"
+    given-names: "Juan José"
+    affiliation: "Universidad Intercultural Tecnológica y Politécnica de Aquila (UITPA)"
+  - family-names: "Estevez Delgado"
+    given-names: "Joaquin"
+    affiliation: "Facultad de Ciencias Físico-Matemáticas, Universidad Michoacana de San Nicolás de Hidalgo"
+version: "1.1.0"
+date-released: 2026-12-17
+license: [MIT, CC-BY-4.0]
+keywords:
+  - "Duffing oscillator"
+  - "Lyapunov exponents"
+  - "multistability"
+  - "basins of attraction"
+  - "Floquet multipliers"
+  - "reproducibility"
